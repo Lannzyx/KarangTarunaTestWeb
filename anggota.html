@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar pengurus dan anggota Karang Taruna">
+  <title>Anggota &amp; Pengurus - Karang Taruna</title>
+  <link rel="canonical" href="https://USERNAME.github.io/WebsiteKarangTarunaTest1/anggota.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anggota &amp; Pengurus - Karang Taruna">
+  <meta property="og:description" content="Daftar pengurus dan anggota Karang Taruna">
+  <link rel="icon" href="assets/img/logo/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <div class="demo-banner" role="status"><strong>Demo</strong> &middot; Tampilan statis untuk presentasi. <a href="admin/index.html">Buka panel admin demo</a></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Karang Taruna - Beranda">
+        <img src="assets/img/logo/logo.jpg" alt="" width="44" height="44">
+        <span class="brand-name">Karang Taruna</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu navigasi">
+        <span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Navigasi utama">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a class="active" aria-current="page" href="anggota.html">Anggota</a></li>
+          <li><a href="jadwal.html">Jadwal Kegiatan</a></li>
+          <li><a href="kas.html">Kas</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-main">
+    <section class="page-head">
+      <div class="container reveal">
+        <p class="eyebrow">Tim Kami</p>
+        <h1>Anggota &amp; Pengurus</h1>
+        <p>Orang-orang di balik kegiatan Karang Taruna. Pilih seksi untuk melihat anggota aktif.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2" style="gap:40px;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));">
+          <div class="reveal">
+            <p class="section-kicker">Struktur</p>
+            <h2>Susunan kepengurusan</h2>
+            <p class="muted">Bagan organisasi membantu warga mengenal struktur tim. Detail per seksi ada di bawah.</p>
+          </div>
+          <div class="card card-static reveal" style="padding:18px;">
+            <img src="assets/img/struktur-katar.jpg" alt="Struktur organisasi Karang Taruna" width="1000" height="1400" style="width:100%;height:auto;border-radius:14px;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Daftar Pengurus</p>
+          <h2>Pilih seksi</h2>
+          <p>Klik tab untuk melihat anggota berdasarkan bidang/seksi.</p>
+        </div>
+        <div class="tabs reveal" role="tablist" aria-label="Pilih seksi pengurus">
+          <button class="tab-btn active" id="tab-1" data-tab="sec-1" role="tab" aria-selected="true" aria-controls="panel-1" tabindex="0" type="button">Badan Pengurus Harian (BPH)</button>
+          <button class="tab-btn" id="tab-2" data-tab="sec-2" role="tab" aria-selected="false" aria-controls="panel-2" tabindex="-1" type="button">Seksi Hubungan Masyarakat (Humas)</button>
+          <button class="tab-btn" id="tab-3" data-tab="sec-3" role="tab" aria-selected="false" aria-controls="panel-3" tabindex="-1" type="button">Seksi Kerohanian &amp; Bimbingan Mental</button>
+          <button class="tab-btn" id="tab-4" data-tab="sec-4" role="tab" aria-selected="false" aria-controls="panel-4" tabindex="-1" type="button">Seksi Kesejahteraan Sosial &amp; UMKM</button>
+          <button class="tab-btn" id="tab-5" data-tab="sec-5" role="tab" aria-selected="false" aria-controls="panel-5" tabindex="-1" type="button">Seksi Kesekretariatan &amp; Lingkungan Hidup</button>
+          <button class="tab-btn" id="tab-6" data-tab="sec-6" role="tab" aria-selected="false" aria-controls="panel-6" tabindex="-1" type="button">Seksi Pendidikan, Pelatihan &amp; Perempuan Anak (P3A)</button>
+          <button class="tab-btn" id="tab-7" data-tab="sec-7" role="tab" aria-selected="false" aria-controls="panel-7" tabindex="-1" type="button">Seksi Seni Budaya &amp; Olahraga</button>
+        </div>
+        <div class="tab-panel active" data-panel="sec-1" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+          <div class="member-grid">
+            <article class="member-card reveal is-lead">
+              <img src="assets/img/pengurus/bph/anwar-fauzi.jpg" alt="Foto Anwar Fauzi" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Anwar Fauzi</p>
+                <p class="role">Ketua</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/bph/bagus-ardhiawan.jpg" alt="Foto Bagus Ardhiawan" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Bagus Ardhiawan</p>
+                <p class="role">Sekretaris Umum</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/bph/maria-roida-tambunan.jpg" alt="Foto Maria Roida Tambunan" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Maria Roida Tambunan</p>
+                <p class="role">Wakil Sekretaris 2</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/bph/nur-dian-utami.jpg" alt="Foto Nur Dian Utami" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Nur Dian Utami</p>
+                <p class="role">Bendahara Umum</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/bph/putri-kusumaningtiyas.jpg" alt="Foto Putri Kusumaningtiyas" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Putri Kusumaningtiyas</p>
+                <p class="role">Wakil Bendahara 1</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/bph/nabillah-ayu-andini.jpg" alt="Foto Nabillah Ayu Andini" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Nabillah Ayu Andini</p>
+                <p class="role">Wakil Bendahara 2</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="tab-panel" data-panel="sec-2" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+          <div class="member-grid">
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/humas/ardian-ramadhani.jpg" alt="Foto Ardian Ramadhani" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Ardian Ramadhani</p>
+                <p class="role">Anggota Humas</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/humas/dimas-algifari.jpg" alt="Foto Dimas Algifari" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Dimas Algifari</p>
+                <p class="role">Anggota Humas</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/humas/farhan-wibowo.jpg" alt="Foto Farhan Wibowo" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Farhan Wibowo</p>
+                <p class="role">Anggota Humas</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/humas/hafizam-swary-alfachrizy.jpg" alt="Foto Hafizam Swary Alfachrizy" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Hafizam Swary Alfachrizy</p>
+                <p class="role">Anggota Humas</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/logo/logo.jpg" alt="Foto Muhamd Reivaldy" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Muhamd Reivaldy</p>
+                <p class="role">Anggota Humas</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/humas/shafira-syabania.jpg" alt="Foto Shafira Syabania" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Shafira Syabania</p>
+                <p class="role">Anggota Humas</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="tab-panel" data-panel="sec-3" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+          <div class="member-grid">
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/kerohanian/m-miftahul-chair.jpg" alt="Foto M. Miftahul Chair" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">M. Miftahul Chair</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/kerohanian/muhammad-faishal-rahman.jpg" alt="Foto Muhammad Faishal Rahman" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Muhammad Faishal Rahman</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="tab-panel" data-panel="sec-4" id="panel-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+          <div class="member-grid">
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/kessos-umkm/mellody-chintya-inez.jpg" alt="Foto Mellody chintya Inez" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Mellody chintya Inez</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/kessos-umkm/muhammad-harun.jpg" alt="Foto Muhammad Harun" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Muhammad Harun</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/kessos-umkm/yadhie-karyadi-utama.jpg" alt="Foto Yadhie Karyadi utama" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Yadhie Karyadi utama</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="tab-panel" data-panel="sec-5" id="panel-5" role="tabpanel" aria-labelledby="tab-5" hidden>
+          <div class="member-grid">
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/klh/abdul-husen.jpg" alt="Foto Abdul Husen" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Abdul Husen</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/klh/aji-febriyanto.jpg" alt="Foto Aji Febriyanto" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Aji Febriyanto</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/klh/ariani-alzahwa-mawa.jpg" alt="Foto Ariani Alzahwa Mawa" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Ariani Alzahwa Mawa</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/klh/elizabet-natalia-tambunan.jpg" alt="Foto Elizabet Natalia Tambunan" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Elizabet Natalia Tambunan</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/klh/muhammad-elliyas.jpg" alt="Foto Muhammad elliyas" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Muhammad elliyas</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="tab-panel" data-panel="sec-6" id="panel-6" role="tabpanel" aria-labelledby="tab-6" hidden>
+          <div class="member-grid">
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/p3a/azizah-chairulishafa.jpg" alt="Foto Azizah Chairulishafa" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Azizah Chairulishafa</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="tab-panel" data-panel="sec-7" id="panel-7" role="tabpanel" aria-labelledby="tab-7" hidden>
+          <div class="member-grid">
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/sbo/danu-pangestu.jpg" alt="Foto Danu Pangestu" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Danu Pangestu</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/sbo/rafli-salim.jpg" alt="Foto Rafli Salim" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Rafli Salim</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/sbo/robbyulloh-saputra.jpg" alt="Foto Robbyulloh Saputra" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">Robbyulloh Saputra</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+            <article class="member-card reveal">
+              <img src="assets/img/pengurus/sbo/gregorius-pratama.jpg" alt="Foto gregorius pratama" loading="lazy" width="640" height="800">
+              <div class="member-body">
+                <p class="name">gregorius pratama</p>
+                <p class="role">Anggota Seksi</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <p class="footer-brand">Karang Taruna</p>
+          <p class="footer-about">Organisasi kepemudaan yang bergerak untuk kemajuan dan kebersamaan lingkungan.</p>
+        </div>
+        <div>
+          <p class="footer-head">Navigasi</p>
+          <ul class="footer-list">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="anggota.html">Anggota</a></li>
+            <li><a href="jadwal.html">Jadwal Kegiatan</a></li>
+            <li><a href="kas.html">Kas</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+            <li><a href="berita.html">Berita</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-head">Kontak</p>
+          <address class="footer-contact">
+            <p>Jl. Contoh Alamat No. 00, Kelurahan/Desa, Kecamatan, Kota/Kabupaten</p>
+            <p><a href="tel:08">08xx-xxxx-xxxx</a></p>
+            <p><a href="mailto:info@example.com">info@example.com</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Karang Taruna</p>
+        <p>Demo statis &middot; Dikelola oleh pengurus Karang Taruna.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="wa-shell" id="wa-shell">
+    <div class="wa-popup" id="wa-popup" role="dialog" aria-label="Pengaduan WhatsApp" aria-hidden="true">
+      <div class="wa-popup-head">
+        <div><p class="wa-popup-title">Pengaduan WhatsApp</p><p class="wa-popup-sub">Respon oleh pengurus</p></div>
+        <button class="wa-close" id="wa-close" aria-label="Tutup popup" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="wa-popup-body">
+        <p>Sampaikan pertanyaan atau pengaduan Anda. Kami akan merespons melalui WhatsApp resmi.</p>
+        <a class="btn btn-primary btn-block" href="https://wa.me/6280000000000?text=Halo%20Karang%20Taruna%2C%20saya%20ingin%20menyampaikan%20pengaduan%3A%20" target="_blank" rel="noopener">Mulai Chat WhatsApp</a>
+      </div>
+    </div>
+    <button class="wa-float" id="wa-float" aria-label="Buka WhatsApp pengaduan" aria-expanded="false" aria-controls="wa-popup" type="button">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </button>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/demo-extra.js" defer></script>
+</body>
+</html>

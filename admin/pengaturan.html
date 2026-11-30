@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Pengaturan - Admin Demo | Karang Taruna</title>
+  <link rel="icon" href="../assets/img/logo/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin-demo.css">
+</head>
+<body>
+  <a class="skip-link" href="#admin-main">Lewati ke konten utama</a>
+  <div class="demo-banner"><strong>Demo</strong>Panel admin tanpa login. Perubahan hanya tersimpan sementara di browser ini dan hilang saat halaman dimuat ulang.</div>
+  <div class="admin-wrap">
+    <aside class="admin-side">
+      <a class="admin-side-brand" href="index.html">Karang Taruna</a>
+      <small>Masuk sebagai admin <span class="demo-badge">Demo</span></small>
+      <button class="admin-side-toggle" type="button" id="admin-nav-toggle" aria-expanded="false" aria-controls="admin-nav">Menu</button>
+      <nav class="admin-nav" id="admin-nav" aria-label="Navigasi admin">
+        <a href="index.html">Dashboard</a>
+        <a href="berita.html">Berita</a>
+        <a href="anggota.html">Anggota/Pengurus</a>
+        <a href="jadwal.html">Jadwal</a>
+        <a href="kas.html">Kas</a>
+        <a href="galeri.html">Galeri</a>
+        <a class="active" aria-current="page" href="pengaturan.html">Pengaturan</a>
+        <a href="accounts.html">Akun Admin</a>
+        <div class="sep"></div>
+        <a href="../index.html" target="_blank" rel="noopener">Lihat Website</a>
+        <a href="login.html">Halaman Login</a>
+        <a href="accounts.html#reset">Reset Data Demo</a>
+      </nav>
+    </aside>
+    <main class="admin-main" id="admin-main">
+      <div class="admin-top"><div><h1>Pengaturan &amp; Konten Situs</h1><p class="muted mb-0">Teks beranda, kontak, WhatsApp, media sosial, dan lokasi.</p></div></div>
+      <div class="admin-note" role="note"><span class="admin-note-icon" aria-hidden="true">i</span><span>Simpan di sini mengubah data demo selama tab masih terbuka. Tombol "Reset Data Demo" mengembalikan semuanya ke awal.</span></div>
+      <form id="form-pengaturan">
+        <div class="admin-card"><h2>Umum &amp; Beranda</h2><div class="row row-2">
+          <div class="form-group"><label for="site_name">Nama Situs</label><input id="site_name" name="site_name"></div>
+          <div class="form-group"><label for="tagline">Tagline / Badge</label><input id="tagline" name="tagline"></div>
+        </div>
+          <div class="form-group"><label for="hero_title">Judul Hero (Beranda)</label><input id="hero_title" name="hero_title"></div>
+          <div class="form-group"><label for="hero_lead">Teks Pembuka Hero</label><textarea id="hero_lead" name="hero_lead"></textarea></div>
+          <div class="form-group"><label for="profil_text">Teks Profil Singkat</label><textarea id="profil_text" name="profil_text"></textarea></div>
+          <div class="form-group"><label for="footer_about">Deskripsi Footer</label><textarea id="footer_about" name="footer_about"></textarea></div>
+        </div>
+        <div class="admin-card"><h2>Kontak &amp; WhatsApp</h2>          <div class="form-group"><label for="address">Alamat</label><textarea id="address" name="address"></textarea></div>
+          <div class="row row-3">
+          <div class="form-group"><label for="phone">Telepon / WA (tampil)</label><input id="phone" name="phone"></div>
+          <div class="form-group"><label for="email">Email</label><input id="email" name="email"></div>
+          <div class="form-group"><label for="hours">Jam Layanan</label><input id="hours" name="hours"></div>
+          </div><div class="row row-2">
+          <div class="form-group"><label for="wa_number">Nomor WA</label><input id="wa_number" name="wa_number" placeholder="contoh 62812..."></div>
+          <div class="form-group"><label for="wa_template">Template Pesan WA</label><input id="wa_template" name="wa_template"></div>
+          </div>          <div class="form-group"><label for="contact_note">Catatan Kontak (opsional)</label><textarea id="contact_note" name="contact_note"></textarea></div>
+        </div>
+        <div class="admin-card"><h2>Media Sosial</h2><div class="row row-2">
+          <div class="form-group"><label for="social_instagram">Instagram (URL)</label><input id="social_instagram" name="social_instagram"></div>
+          <div class="form-group"><label for="social_facebook">Facebook (URL)</label><input id="social_facebook" name="social_facebook"></div>
+          <div class="form-group"><label for="social_youtube">YouTube (URL)</label><input id="social_youtube" name="social_youtube"></div>
+          <div class="form-group"><label for="social_tiktok">TikTok (URL)</label><input id="social_tiktok" name="social_tiktok"></div>
+        </div></div>
+        <div class="admin-card"><h2>Lokasi / Maps</h2>          <div class="form-group"><label for="maps_link">Link Google Maps</label><input id="maps_link" name="maps_link"></div>
+        <p class="help">Kode embed peta dikelola dari versi PHP.</p></div>
+        <div class="demo-form-actions"><button class="btn btn-primary" type="submit">Simpan Semua Pengaturan</button><button class="btn btn-outline" type="button" id="reset-demo">Reset Data Demo</button></div>
+      </form>
+    </main>
+  </div>
+  <div class="admin-modal" id="admin-modal" hidden role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+    <div class="admin-modal-card">
+      <div class="admin-modal-head"><h2 id="admin-modal-title">Formulir</h2><button class="admin-modal-close" type="button" data-modal-close aria-label="Tutup formulir">&times;</button></div>
+      <div class="admin-modal-body" id="admin-modal-body"></div>
+    </div>
+  </div>
+  <script>window.KT_DEMO = {"settings":{"site_name":"Karang Taruna","tagline":"Website Resmi Organisasi","hero_title":"Karang Taruna - Bersama Membangun Lingkungan","hero_lead":"Selamat datang di website Karang Taruna. Kami adalah wadah pengembangan generasi muda yang aktif berkontribusi melalui kegiatan sosial, budaya, dan pemberdayaan masyarakat.","profil_text":"Karang Taruna merupakan organisasi kepemudaan yang bertujuan menumbuhkan kepedulian sosial, kreativitas, dan kebersamaan warga","footer_about":"Organisasi kepemudaan yang bergerak untuk kemajuan dan kebersamaan lingkungan.","address":"Jl. Contoh Alamat No. 00, Kelurahan/Desa, Kecamatan, Kota/Kabupaten","phone":"08xx-xxxx-xxxx","email":"info@example.com","hours":"Senin–Sabtu, 16.00–20.00 WIB","wa_number":"6280000000000","wa_template":"Halo Karang Taruna, saya ingin menyampaikan pengaduan: ","social_instagram":"#","social_facebook":"#","social_youtube":"#","social_tiktok":"#","maps_link":"https://www.google.com/maps","contact_note":""},"news":[{"id":6,"title":"Berita Uji","slug":"berita-uji","date":null,"category":"","author":"","summary":"","content":"isi uji","image":"","is_published":true,"is_highlight":false,"sort_order":0},{"id":5,"title":"Uji injeksi","slug":"uji-injeksi-2","date":null,"category":"x","author":"","summary":"","content":"isi","image":"","is_published":false,"is_highlight":false,"sort_order":0},{"id":4,"title":"Uji injeksi","slug":"uji-injeksi","date":null,"category":"x","author":"","summary":"","content":"isi","image":"","is_published":false,"is_highlight":false,"sort_order":0},{"id":1,"title":"Kerja Bakti Bersama Warga","slug":"kerja-bakti-bersama-warga","date":"2026-11-12","category":"Kegiatan","author":"Admin","summary":"Anggota dan warga bergotong royong membersihkan lingkungan untuk menciptakan suasana yang lebih nyaman dan sehat.","content":"Anggota dan warga bergotong royong membersihkan lingkungan untuk menciptakan suasana yang lebih nyaman dan sehat.","image":"assets/img/kegiatan/dsc-0888.jpg","is_published":true,"is_highlight":true,"sort_order":1},{"id":2,"title":"Acara Kebersamaan Pemuda","slug":"acara-kebersamaan-pemuda","date":"2026-10-28","category":"Berita","author":"Admin","summary":"Kegiatan silaturahmi dan diskusi program kerja untuk memperkuat kolaborasi antar pemuda di lingkungan sekitar.","content":"Kegiatan silaturahmi dan diskusi program kerja untuk memperkuat kolaborasi antar pemuda di lingkungan sekitar.","image":"assets/img/kegiatan/img-20250927-095125.jpg","is_published":true,"is_highlight":true,"sort_order":2},{"id":3,"title":"Partisipasi Kegiatan Sosial","slug":"partisipasi-kegiatan-sosial","date":"2026-10-15","category":"Sosial","author":"Admin","summary":"Karang Taruna turut serta dalam kegiatan sosial sebagai bentuk kepedulian dan kontribusi bagi masyarakat.","content":"Karang Taruna turut serta dalam kegiatan sosial sebagai bentuk kepedulian dan kontribusi bagi masyarakat.","image":"assets/img/kegiatan/img-20260927-wa0185.jpg","is_published":true,"is_highlight":true,"sort_order":3}],"schedules":[{"id":1,"date":"2026-11-22","time_text":"19.30 WIB - selesai","title":"Rapat Koordinasi Pengurus","location":"(Placeholder) Sekretariat Karang Taruna","category":"","description":"Evaluasi program berjalan dan perencanaan kegiatan bulan berikutnya.","is_visible":true},{"id":2,"date":"2026-11-30","time_text":"07.00 - 10.00 WIB","title":"Kerja Bakti Lingkungan","location":"(Placeholder) Lingkungan RT/RW setempat","category":"","description":"Gotong royong membersihkan area lingkungan bersama warga dan pemuda.","is_visible":true},{"id":3,"date":"2026-12-05","time_text":"16.00 - 18.00 WIB","title":"Latihan Seni \u0026 Budaya","location":"(Placeholder) Balai warga","category":"","description":"Latihan rutin persiapan penampilan pada acara akhir tahun.","is_visible":true},{"id":4,"date":"2026-12-14","time_text":"08.00 WIB - selesai","title":"Bakti Sosial","location":"(Placeholder) Titik kumpul disepakati","category":"","description":"Kegiatan sosial untuk warga sekitar (detail menyusul).","is_visible":true}],"kas":[{"id":4,"date":"2026-11-15","description":"Perlengkapan kerja bakti","type":"pengeluaran","amount":450000,"category":"Kerja Bakti Nov 2026"},{"id":3,"date":"2026-11-10","description":"Konsumsi rapat \u0026 kegiatan","type":"pengeluaran","amount":300000,"category":"Operasional"},{"id":2,"date":"2026-11-05","description":"Donasi kegiatan sosial","type":"pemasukan","amount":1000000,"category":"Donasi"},{"id":1,"date":"2026-11-01","description":"Iuran anggota bulan November","type":"pemasukan","amount":1000000,"category":"Iuran Anggota"}],"gallery":[{"id":2,"image":"assets/img/kegiatan/img-20260628-wa0053.jpg","caption":"Dokumentasi kegiatan 2"},{"id":3,"image":"assets/img/kegiatan/img-20260927-wa0296.jpg","caption":"Dokumentasi kegiatan 3"},{"id":4,"image":"assets/img/kegiatan/img-20260927-wa0322.jpg","caption":"Dokumentasi kegiatan 4"}],"sections":[{"id":1,"name":"Badan Pengurus Harian (BPH)","sort_order":1},{"id":2,"name":"Seksi Hubungan Masyarakat (Humas)","sort_order":2},{"id":3,"name":"Seksi Kerohanian \u0026 Bimbingan Mental","sort_order":3},{"id":4,"name":"Seksi Kesejahteraan Sosial \u0026 UMKM","sort_order":4},{"id":5,"name":"Seksi Kesekretariatan \u0026 Lingkungan Hidup","sort_order":5},{"id":6,"name":"Seksi Pendidikan, Pelatihan \u0026 Perempuan Anak (P3A)","sort_order":6},{"id":7,"name":"Seksi Seni Budaya \u0026 Olahraga","sort_order":7}],"members":[{"id":1,"section_id":1,"name":"Anwar Fauzi","jabatan":"Ketua","sort_order":1,"is_active":true},{"id":7,"section_id":2,"name":"Ardian Ramadhani","jabatan":"Anggota Humas","sort_order":1,"is_active":true},{"id":13,"section_id":3,"name":"M. Miftahul Chair","jabatan":"Anggota Seksi","sort_order":1,"is_active":true},{"id":15,"section_id":4,"name":"Mellody chintya Inez","jabatan":"Anggota Seksi","sort_order":1,"is_active":true},{"id":18,"section_id":5,"name":"Abdul Husen","jabatan":"Anggota Seksi","sort_order":1,"is_active":true},{"id":23,"section_id":6,"name":"Azizah Chairulishafa","jabatan":"Anggota Seksi","sort_order":1,"is_active":true},{"id":24,"section_id":7,"name":"Danu Pangestu","jabatan":"Anggota Seksi","sort_order":1,"is_active":true},{"id":2,"section_id":1,"name":"Bagus Ardhiawan","jabatan":"Sekretaris Umum","sort_order":2,"is_active":true},{"id":8,"section_id":2,"name":"Dimas Algifari","jabatan":"Anggota Humas","sort_order":2,"is_active":true},{"id":14,"section_id":3,"name":"Muhammad Faishal Rahman","jabatan":"Anggota Seksi","sort_order":2,"is_active":true},{"id":16,"section_id":4,"name":"Muhammad Harun","jabatan":"Anggota Seksi","sort_order":2,"is_active":true},{"id":19,"section_id":5,"name":"Aji Febriyanto","jabatan":"Anggota Seksi","sort_order":2,"is_active":true},{"id":25,"section_id":7,"name":"Rafli Salim","jabatan":"Anggota Seksi","sort_order":2,"is_active":true},{"id":3,"section_id":1,"name":"Maria Roida Tambunan","jabatan":"Wakil Sekretaris 2","sort_order":3,"is_active":true},{"id":9,"section_id":2,"name":"Farhan Wibowo","jabatan":"Anggota Humas","sort_order":3,"is_active":true},{"id":17,"section_id":4,"name":"Yadhie Karyadi utama","jabatan":"Anggota Seksi","sort_order":3,"is_active":true},{"id":20,"section_id":5,"name":"Ariani Alzahwa Mawa","jabatan":"Anggota Seksi","sort_order":3,"is_active":true},{"id":26,"section_id":7,"name":"Robbyulloh Saputra","jabatan":"Anggota Seksi","sort_order":3,"is_active":true},{"id":4,"section_id":1,"name":"Nur Dian Utami","jabatan":"Bendahara Umum","sort_order":4,"is_active":true},{"id":10,"section_id":2,"name":"Hafizam Swary Alfachrizy","jabatan":"Anggota Humas","sort_order":4,"is_active":true},{"id":21,"section_id":5,"name":"Elizabet Natalia Tambunan","jabatan":"Anggota Seksi","sort_order":4,"is_active":true},{"id":27,"section_id":7,"name":"gregorius pratama","jabatan":"Anggota Seksi","sort_order":4,"is_active":true},{"id":5,"section_id":1,"name":"Putri Kusumaningtiyas","jabatan":"Wakil Bendahara 1","sort_order":5,"is_active":true},{"id":11,"section_id":2,"name":"Muhamd Reivaldy","jabatan":"Anggota Humas","sort_order":5,"is_active":true},{"id":22,"section_id":5,"name":"Muhammad elliyas","jabatan":"Anggota Seksi","sort_order":5,"is_active":true},{"id":6,"section_id":1,"name":"Nabillah Ayu Andini","jabatan":"Wakil Bendahara 2","sort_order":6,"is_active":true},{"id":12,"section_id":2,"name":"Shafira Syabania","jabatan":"Anggota Humas","sort_order":6,"is_active":true}]};window.KT_DEMO_ADMINS = [{"username":"admin","email":"admin@karangtaruna.example","created_at":"22 November 2026"},{"username":"operator","email":"operator@karangtaruna.example","created_at":"24 November 2026"}];</script>
+  <script src="../js/admin.js" defer></script>
+</body>
+</html>
